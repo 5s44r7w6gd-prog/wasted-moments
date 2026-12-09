@@ -1,29 +1,12 @@
 {
   "next_topic": 2,
   "series_next": {
-    "NEWS": 7,
+    "NEWS": 8,
     "SECRETS": 6,
     "TIPS": 2,
     "YOU ASKED": 2
   },
-  "part2_pending": {
-    "topic": "Every main GTA game and its release year (topic 1) - Part 2: 2004-2026",
-    "series": "GTA 6 SECRETS #5 PT 2",
-    "theme": "secrets",
-    "facts_left": [
-      "2004 GTA Advance (Game Boy Advance): first handheld-exclusive GTA, the only one not made by Rockstar (Digital Eclipse)",
-      "2005 Liberty City Stories (PSP): first 3D GTA on a handheld, 6-player local multiplayer",
-      "2006 Vice City Stories (PSP): set in 1984, empire system to take over businesses",
-      "2008 GTA IV (PS3/Xbox 360): first HD GTA, online multiplayer up to 32 players, Niko Bellic",
-      "2009 Chinatown Wars (Nintendo DS): back to top-down with comic-book art style",
-      "2013 GTA V: three switchable heroes and heists; GTA Online up to 30 players",
-      "2026 GTA 6: released Nov 19, 2026 on PS5 and Xbox Series X|S - 13 years after GTA V (re-check date)"
-    ],
-    "sources": [
-      "https://www.gamespot.com/gallery/evolution-of-grand-theft-auto-milestones-from-ever/2900-1552/",
-      "https://www.gamesradar.com/gta-timeline-every-gta-game-in-order"
-    ]
-  },
+  "part2_pending": null,
   "last_cliffhanger_date": "2026-12-08",
   "topic_bank_version": 2
 }
