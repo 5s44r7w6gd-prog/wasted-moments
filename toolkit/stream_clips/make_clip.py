@@ -1,4 +1,8 @@
-# usage: make_clip.py spec.json   -> builds vertical stream-clip Short
+# usage: python3 make_clip.py spec.json  -> builds a vertical stream-clip Short (facecam under gameplay)
+# spec keys: out_dir, name, src, series, credit, segments [[start,end] source seconds],
+#   hook {big1:[..], big2:[..]}, captions [[[lines], out_start, out_end]], optional bleeps [[out_start,out_end]],
+#   optional game_crop "w:h:x:y" (default 1440:860:160:0 = gameplay without the bottom subtitles),
+#   optional cam_crop "w:h:x:y" (default 316:300:1602:4 = Ducky Bhai facecam, top right)
 import json, sys, subprocess, os
 from PIL import Image, ImageDraw, ImageFont, ImageFilter
 S = json.load(open(sys.argv[1])); OUT = S["out_dir"]; os.makedirs(OUT, exist_ok=True)
@@ -56,10 +60,11 @@ if bl:
 else:
     fc = ["[0:v]null[cv];[0:a]loudnorm=I=-14:TP=-1.5[ca]"]
 fc.append("[cv]split=3[g1][g2][g3]")
-fc.append(f"[g1]crop=1440:860:160:0,scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920,boxblur=30:3,eq=brightness=-0.25[bg]")
-GY = 400; fc.append(f"[g2]crop=1440:860:160:0,scale=1080:-2[game]")
-fc.append(f"[g3]crop=316:300:1602:4,scale=760:-2[cam]")
-fc.append(f"[bg][game]overlay=0:{GY}[t1];[t1][cam]overlay=(W-w)/2:{GY+645+30}[t2]")
+GC = S.get("game_crop","1440:860:160:0"); CC = S.get("cam_crop","316:300:1602:4")
+fc.append(f"[g1]crop={GC},scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920,boxblur=30:3,eq=brightness=-0.25[bg]")
+GY = 400; fc.append(f"[g2]crop={GC},scale=1080:-2[game]")
+fc.append(f"[g3]crop={CC},scale=760:-2[cam]")
+fc.append(f"[bg][game]overlay=0:{GY}[t1];[t1][cam]overlay=(W-w)/2:{GY+int(1080*int(GC.split(":")[1])/int(GC.split(":")[0]))+30}[t2]")
 last = "t2"
 for j,(png,a,b) in enumerate(ovs):
     fc.append(f"[{last}][{j+1}:v]overlay=0:0:enable='between(t,{a},{b})'[o{j}]"); last=f"o{j}"
