@@ -1,5 +1,27 @@
 {
-  "next_number": 3,
-  "assets": {},
+  "next_number": 4,
+  "assets": {
+    "part_XuYm5c0Xfs4_1-20-00_1-35-00.mp4": {
+      "used": [
+        [
+          595,
+          599.8
+        ],
+        [
+          622.5,
+          631
+        ],
+        [
+          645,
+          650.3
+        ],
+        [
+          665,
+          680
+        ]
+      ],
+      "done": false
+    }
+  },
   "notes": "assets: {<release asset name>: {\"used\": [[start_sec, end_sec], ...], \"done\": false}}. Stream Clips #1 and #2 were made by hand on 2026-12-10 from stream XuYm5c0Xfs4 1:05:00-1:20:00 (not in the release)."
 }
