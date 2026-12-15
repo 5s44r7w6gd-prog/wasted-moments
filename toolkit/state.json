@@ -1,28 +1,12 @@
 {
   "next_topic": 7,
   "series_next": {
-    "NEWS": 13,
+    "NEWS": 14,
     "SECRETS": 10,
     "TIPS": 3,
     "YOU ASKED": 2
   },
-  "part2_pending": {
-    "topic": "Real places that inspired Leonida - Part 2: Vice City itself",
-    "series": "GTA 6 SECRETS #9 PT 2",
-    "theme": "secrets",
-    "facts_left": [
-      "Cortez Hotel = real Colony Hotel on Ocean Drive (Art Deco, blue neon); 2002 Vice City called it the Colon Hotel",
-      "Megamundo tower = One Biscayne Tower, real 39-floor Miami tower from 1972",
-      "Sahara Arena = Kaseya Center (Miami Heat arena); Vice City Narcos = Miami Heat parody",
-      "Lucia's Belmar apartment = real Belmar Condominium (1973), demolished in 2022 - now an empty lot",
-      "Vice City International Airport = Miami International Airport; Port Vice City = PortMiami on Dodge Island",
-      "Stockyards = Allapattah industrial area with Wynwood-style murals; Ocean Beach = South Beach/Ocean Drive"
-    ],
-    "sources": [
-      "https://www.gtabase.com/articles/gta-6/how-gta-6-s-leonida-compares-to-real-life-florida-locations",
-      "https://www.pcgamer.com/games/grand-theft-auto/gta6-map"
-    ]
-  },
+  "part2_pending": null,
   "last_cliffhanger_date": "2026-12-14",
   "topic_bank_version": 2
 }
