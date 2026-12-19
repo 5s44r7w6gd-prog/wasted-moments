@@ -1,5 +1,5 @@
 {
-  "next_number": 17,
+  "next_number": 19,
   "assets": {
     "part_XuYm5c0Xfs4_1-20-00_1-35-00.mp4": {
       "used": [
@@ -158,6 +158,23 @@
         [
           727,
           735.5
+        ],
+        [
+          143,
+          161
+        ]
+      ],
+      "done": true
+    },
+    "part_XuYm5c0Xfs4_4-30-00_4-45-00.mp4": {
+      "used": [
+        [
+          541,
+          556
+        ],
+        [
+          612,
+          618
         ]
       ],
       "done": false
