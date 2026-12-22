@@ -1,5 +1,5 @@
 {
-  "next_number": 23,
+  "next_number": 25,
   "assets": {
     "part_XuYm5c0Xfs4_1-20-00_1-35-00.mp4": {
       "used": [
@@ -223,6 +223,36 @@
         ]
       ],
       "done": true
+    },
+    "part_XuYm5c0Xfs4_5-50-00_6-05-00.mp4": {
+      "used": [
+        [
+          849,
+          854.5
+        ],
+        [
+          876,
+          898
+        ]
+      ],
+      "done": true
+    },
+    "part_XuYm5c0Xfs4_6-30-00_6-45-00.mp4": {
+      "used": [
+        [
+          261,
+          270
+        ],
+        [
+          518,
+          528
+        ],
+        [
+          620,
+          632
+        ]
+      ],
+      "done": false
     }
   },
   "notes": "assets: {<release asset name>: {\"used\": [[start_sec, end_sec], ...], \"done\": false}}. Stream Clips #1 and #2 were made by hand on 2026-12-10 from stream XuYm5c0Xfs4 1:05:00-1:20:00 (not in the release)."
